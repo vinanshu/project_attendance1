@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+dist/
+build/
+*.spec
+
+# Arduino
+build/
+libraries/
+
+# Data/Logs
+*.xlsx
+desktop_app/0
+desktop_app/0)
+desktop_app/12)
+desktop_app/4.25)
+desktop_app/c1)
+desktop_app/c2)
+desktop_app/c3)
+desktop_app/c4)
+desktop_app/c5)
+desktop_app/tm_*
+desktop_app/+639xxxxxxxxx)
+
+# IDEs
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+customtkinter
+supabase
+pandas
+openpyxl
+Pillow
+pyinstaller
