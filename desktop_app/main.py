@@ -318,7 +318,7 @@ class AttendanceApp(ctk.CTk):
             self.add_field("POSITION", "position", parent=self.dynamic_form)
             self.add_field("PHONE", "phone", parent=self.dynamic_form)
             self.add_field("EMAIL", "email", parent=self.dynamic_form)
-            self.add_field("SCHEDULE", "schedule", field_type="option", values=["6am - 6pm"], parent=self.dynamic_form)
+            self.add_field("SCHEDULE", "schedule", field_type="option", values=["6am - 6pm","8am - 5pm","7am - 4pm","6pm - 6am"], parent=self.dynamic_form)
 
     def switch_view(self, name):
         self.current_view = name
